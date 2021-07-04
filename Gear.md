@@ -1,1 +1,2 @@
+This page allows the user to manage gear, look up its use, location and meta info. New gear can also be added to the database.
 ![](https://github.com/FunkyMcMilker/Database-Applications-Webster-U/blob/main/Rooms%20Page-Gear%20Page.png)
