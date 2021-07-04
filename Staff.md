@@ -1,2 +1,2 @@
-
-![](https://github.com/FunkyMcMilker/Database-Applications-Webster-U/blob/main/Rooms%20Page-Page-1.png)
+This page allows the user to manage staff. Staff can be looked up, their data can be views. New staff can be added to the database. 
+![](https://github.com/FunkyMcMilker/Database-Applications-Webster-U/blob/main/Rooms%20Page-Staff%20Page.png)
